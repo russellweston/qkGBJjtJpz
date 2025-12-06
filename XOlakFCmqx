@@ -1,0 +1,26 @@
+```python
+import random
+
+def generate_random_numbers(n):
+    random_numbers = [random.randint(1, 100) for _ in range(n)]
+    return random_numbers
+
+n = random.randint(10, 20)
+random_numbers = generate_random_numbers(n)
+print(random_numbers)
+``` 
+
+Hoặc: 
+
+```python
+import random
+
+def generate_random_string(length):
+    letters = 'abcdefghijklmnopqrstuvwxyz'
+    random_string = ''.join(random.choice(letters) for _ in range(length))
+    return random_string
+
+n = random.randint(10, 20)
+random_string = generate_random_string(n)
+print(random_string)
+```
